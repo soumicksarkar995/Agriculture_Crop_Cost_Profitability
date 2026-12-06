@@ -1,5 +1,7 @@
 # 🌾 Agriculture Crops Analytics Dashboard (Power BI)
 
+Portfolio note: This case study uses synthetic/demo data. All figures, benchmarks, and the 2026 forecast are illustrative and do not represent real farms or business outcomes.
+
 ## 🚀 Project Overview  
 This project presents a comprehensive **Agriculture Crops Analytics Dashboard** built using **Power BI**.  
 It provides insights into **cost structure, profitability, efficiency benchmarking, and future forecasting** for agricultural crops.
